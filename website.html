@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Creative Shop</title>
+
+<style>
+body{
+    margin:0;
+    font-family: 'Segoe UI', sans-serif;
+    background:#f5f5f5;
+}
+
+header{
+    background:#111;
+    color:#fff;
+    padding:15px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+header h1{margin:0;}
+
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+}
+
+.hero{
+    background:linear-gradient(to right,#ff7e5f,#feb47b);
+    color:white;
+    padding:60px;
+    text-align:center;
+}
+
+.section{
+    padding:40px;
+}
+
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:15px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+    text-align:center;
+}
+
+.card img{
+    width:100%;
+    height:150px;
+    object-fit:cover;
+}
+
+button{
+    background:#ff7e5f;
+    color:white;
+    border:none;
+    padding:10px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+input, textarea{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>CreativeShop</h1>
+<nav>
+<a href="#home">Home</a>
+<a href="#categories">Categories</a>
+<a href="#products">Products</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<div class="hero" id="home">
+<h2>Welcome to Creative Shop</h2>
+<p>Discover unique products with style ✨</p>
+</div>
+
+<div class="section" id="categories">
+<h2>Categories</h2>
+<div class="products">
+<div class="card">Fashion</div>
+<div class="card">Electronics</div>
+<div class="card">Home Decor</div>
+<div class="card">Accessories</div>
+</div>
+</div>
+
+<div class="section" id="products">
+<h2>Featured Products</h2>
+<div class="products">
+<div class="card">
+<img src="C:\Users\BALAGUHAN\OneDrive\Documents\Pictures\OIP.jpeg">
+<h3>Product 1</h3>
+<p>$20</p>
+<button onclick="addToCart('Product 1')">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="C:\Users\BALAGUHAN\OneDrive\Documents\Pictures\OIP (1).jpeg">
+<h3>Product 2</h3>
+<p>$35</p>
+<button onclick="addToCart('Product 2')">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="C:\Users\BALAGUHAN\OneDrive\Documents\Pictures\OIP (2).jpeg">
+<h3>Product 3</h3>
+<p>$50</p>
+<button onclick="addToCart('Product 3')">Add to Cart</button>
+</div>
+</div>
+</div>
+
+<div class="section" id="contact">
+<h2>Contact Us</h2>
+<form onsubmit="submitForm(event)">
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Your Email" required>
+<textarea placeholder="Your Message" required></textarea>
+<button type="submit">Send Message</button>
+</form>
+</div>
+
+<footer>
+<p>© 2026 CreativeShop | Designed with ❤️</p>
+</footer>
+
+<script>
+function addToCart(product){
+    alert(product + " added to cart!");
+}
+
+function submitForm(e){
+    e.preventDefault();
+    alert("Message sent successfully!");
+}
+</script>
+
+</body>
+</html>
